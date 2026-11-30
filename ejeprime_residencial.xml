@@ -5,13 +5,29 @@
     <link>https://www.ejeprime.com/residencial</link>
     <description>Noticias sobre promociones residenciales - EjePrime</description>
     <language>es</language>
-    <lastBuildDate>Sun, 29 Nov 2026 16:07:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:05:17 +0000</lastBuildDate>
     <atom:link href="https://www.ejeprime.com/residencial" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AT Capital y Layetana Living invierten 125 millones en un proyecto residencial en Bilbao</title>
+      <link>https://www.ejeprime.com/residencial/at-capital-y-layetana-living-adquieren-un-suelo-residencial-en-bilbao-por-125-millones</link>
+      <guid isPermaLink="true">https://www.ejeprime.com/residencial/at-capital-y-layetana-living-adquieren-un-suelo-residencial-en-bilbao-por-125-millones</guid>
+      <pubDate>Mon, 30 Nov 2026 20:05:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>España necesitaría más de 548.000 plazas de Pbsa para atender la actual demanda</title>
+      <link>https://www.ejeprime.com/residencial/espana-necesitaria-mas-de-548000-plazas-de-pbsa-para-atender-la-actual-demanda</link>
+      <guid isPermaLink="true">https://www.ejeprime.com/residencial/espana-necesitaria-mas-de-548000-plazas-de-pbsa-para-atender-la-actual-demanda</guid>
+      <pubDate>Mon, 30 Nov 2026 13:15:00 +0000</pubDate>
+      <description>El conjunto de la Península Ibérica incorporará 21.000 camas hasta 2027, de las cuales 12.000 serán en territorio nacional y 9.000 en Portugal. Pese ello, la tasa de cobertura se mantendrá entre las más bajas de Europa con el 8%.</description>
+      <dc:creator>EjePrime</dc:creator>
+    </item>
     <item>
       <title>Kutxabank acelera en el negocio promotor con un volumen de financiación de 900 millones</title>
       <link>https://www.ejeprime.com/residencial/kutxabank-acelera-en-el-negocio-promotor-con-un-volumen-de-financiacion-de-900-millones</link>
       <guid isPermaLink="true">https://www.ejeprime.com/residencial/kutxabank-acelera-en-el-negocio-promotor-con-un-volumen-de-financiacion-de-900-millones</guid>
-      <pubDate>Sun, 29 Nov 2026 16:07:27 +0000</pubDate>
+      <pubDate>Fri, 27 Nov 2026 12:02:00 +0000</pubDate>
+      <description>Durante los nueve primeros meses de 2026, la entidad ha crecido a tasas del 26% y ha empezado a trabajar con 27 nuevos promotores, financiando la construcción de un total de 5.668 viviendas, en su mayoría sostenibles y protegidas.</description>
+      <dc:creator>EjePrime</dc:creator>
     </item>
     <item>
       <title>El déficit de vivienda conquista las propuestas de los partidos ante la cita electoral del 29N</title>
@@ -187,22 +203,6 @@
       <guid isPermaLink="true">https://www.ejeprime.com/residencial/la-compraventa-de-viviendas-cae-el-134-en-septiembre-su-mayor-caida-en-mas-de-dos-anos</guid>
       <pubDate>Tue, 17 Nov 2026 09:08:00 +0000</pubDate>
       <description>Sería el noveno deterioro en este año. Las operaciones sobre viviendas nuevas bajaron un 11,6%, hasta las 12.145 transacciones. Las de segunda mano disminuyeron de manera más pronunciada, un 14%, hasta las 42.403 operaciones.</description>
-      <dc:creator>EjePrime</dc:creator>
-    </item>
-    <item>
-      <title>Consumo pide a Madrid actuar contra 4.500 anuncios de viviendas turísticas ilegales</title>
-      <link>https://www.ejeprime.com/residencial/consumo-pide-a-madrid-actuar-contra-4500-anuncios-de-viviendas-turisticas-ilegales</link>
-      <guid isPermaLink="true">https://www.ejeprime.com/residencial/consumo-pide-a-madrid-actuar-contra-4500-anuncios-de-viviendas-turisticas-ilegales</guid>
-      <pubDate>Fri, 13 Nov 2026 13:22:00 +0000</pubDate>
-      <description>El Ministerio de Derechos Sociales, Consumo y Agenda 2030 ha bloqueado las URLs pero solicita al Consistorio de la capital que exija a las plataformas su cierre también en el extranjero, desde donde todavía es posible el acceso.</description>
-      <dc:creator>EjePrime</dc:creator>
-    </item>
-    <item>
-      <title>Singold invierte más de 20 millones en un nuevo flex living en Madrid</title>
-      <link>https://www.ejeprime.com/residencial/singold-invierte-mas-de-20-millones-en-un-nuevo-flex-living-en-madrid</link>
-      <guid isPermaLink="true">https://www.ejeprime.com/residencial/singold-invierte-mas-de-20-millones-en-un-nuevo-flex-living-en-madrid</guid>
-      <pubDate>Fri, 13 Nov 2026 11:50:00 +0000</pubDate>
-      <description>El proyecto, situado en el distrito de Villaverde y operado por la plataforma Sharing Co, cuenta con una un total de 126 unidades y su comercialización contempla la venta individual de los activos alojativos a inversores.</description>
       <dc:creator>EjePrime</dc:creator>
     </item>
   </channel>

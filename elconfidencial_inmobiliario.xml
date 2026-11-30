@@ -5,21 +5,21 @@
     <link>https://www.elconfidencial.com/inmobiliario/</link>
     <description>Noticias inmobiliarias de El Confidencial</description>
     <language>es</language>
-    <lastBuildDate>Sun, 29 Nov 2026 16:07:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:05:18 +0000</lastBuildDate>
     <atom:link href="https://www.elconfidencial.com/inmobiliario/" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Balance de la vivienda tras ocho años del PSOE: correr cada vez más rápido para seguir en el mismo sitio</title>
-      <link>https://www.elconfidencial.com/inmobiliario/residencial/2026-11-29/balance-vivienda-tras-ocho-anos-psoe_4474537/</link>
-      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/residencial/2026-11-29/balance-vivienda-tras-ocho-anos-psoe_4474537/</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-      <description>La vivienda ha marcado los ocho años de Gobierno de Pedro Sánchez y promete hacerlo también la próxima legislatura. Gane quien gane, la tendrá como prioridad y como auténtica prueba de fuego</description>
-    </item>
     <item>
       <title>"Los políticos prefieren que les critiquen por no hacer nada a arriesgarse a gestionar la vivienda"</title>
       <link>https://www.elconfidencial.com/inmobiliario/2026-11-29/entrevista-jaime-perez-luque-profesor-escp-business-school-vivienda-alquiler-bruselas_4464641/</link>
       <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/2026-11-29/entrevista-jaime-perez-luque-profesor-escp-business-school-vivienda-alquiler-bruselas_4464641/</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <description>Jaime Pérez Luque es miembro del Consejo Asesor de Vivienda de la Comisión Europea y autor de 'La puerta cerrada: La crisis de la vivienda y el nuevo éxodo', obra nacida tras procesar más de 13.000 testimonios recogidos por Bruselas en toda Europa</description>
+    </item>
+    <item>
+      <title>Balance de la vivienda tras ocho años del PSOE: correr cada vez más rápido para seguir en el mismo sitio</title>
+      <link>https://www.elconfidencial.com/inmobiliario/residencial/2026-11-29/balance-vivienda-tras-ocho-anos-psoe_4474537/</link>
+      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/residencial/2026-11-29/balance-vivienda-tras-ocho-anos-psoe_4474537/</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <description>La vivienda ha marcado los ocho años de Gobierno de Pedro Sánchez y promete hacerlo también la próxima legislatura. Gane quien gane, la tendrá como prioridad y como auténtica prueba de fuego</description>
     </item>
     <item>
       <title>Interior obliga a cambiar de mano a la Madrid Horse Week para poner el centro de datos del 29-N</title>
@@ -70,6 +70,12 @@
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>El multimillonario indio dueño del Leganés hará un hotel de lujo en Alcalá 44</title>
+      <link>https://www.elconfidencial.com/inmobiliario/hoteles/2026-11-25/hoteles-blasson-properties-besant-mexicanos-alcala-44-mercado-inmobiliario_4471432/</link>
+      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/hoteles/2026-11-25/hoteles-blasson-properties-besant-mexicanos-alcala-44-mercado-inmobiliario_4471432/</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>BeLog entra en el 'top ten' de la logística patria con 600M bajo gestión y un plan para crecer otro 50%</title>
       <link>https://www.elconfidencial.com/inmobiliario/logistica/2026-11-25/belog-top-ten-logistica-cartera-activos_4471038/</link>
       <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/logistica/2026-11-25/belog-top-ten-logistica-cartera-activos_4471038/</guid>
@@ -79,12 +85,6 @@
       <title>Javier Gómez: "El suelo hoy es más barato que hace 20 años; construir es lo que cuesta tres veces más"</title>
       <link>https://www.elconfidencial.com/inmobiliario/suelo/2026-11-25/entrevista-inmobiliario-javier-gomez-aklea-cbtrntrv_4471477/</link>
       <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/suelo/2026-11-25/entrevista-inmobiliario-javier-gomez-aklea-cbtrntrv_4471477/</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>El multimillonario indio dueño del Leganés hará un hotel de lujo en Alcalá 44</title>
-      <link>https://www.elconfidencial.com/inmobiliario/hoteles/2026-11-25/hoteles-blasson-properties-besant-mexicanos-alcala-44-mercado-inmobiliario_4471432/</link>
-      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/hoteles/2026-11-25/hoteles-blasson-properties-besant-mexicanos-alcala-44-mercado-inmobiliario_4471432/</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -154,15 +154,15 @@
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>CaixaBank insta la subasta de un 'Mercadona' de Rodrigo Rato por una deuda de 2,3 M</title>
-      <link>https://www.elconfidencial.com/inmobiliario/2026-11-18/rodrigo-rato-deuda-subasta-mercadona-castellanos-guell-pasquin-lazard-caixabank_4465801/</link>
-      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/2026-11-18/rodrigo-rato-deuda-subasta-mercadona-castellanos-guell-pasquin-lazard-caixabank_4465801/</guid>
+      <title>El 'peaje' por cambiar de piso: un contrato nuevo sale mucho más caro que renovar</title>
+      <link>https://www.elconfidencial.com/inmobiliario/residencial/2026-11-18/alquiler-arrendamiento-renta-inquilino-caixabank-research_4464561/</link>
+      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/residencial/2026-11-18/alquiler-arrendamiento-renta-inquilino-caixabank-research_4464561/</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>El 'house flipping' gripa: otro de los referentes del sector se ve obligado a bajar precios</title>
-      <link>https://www.elconfidencial.com/inmobiliario/residencial/2026-11-18/casas-lujo-house-flipping-sector-residencial-best-flats-velzia_4461585/</link>
-      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/residencial/2026-11-18/casas-lujo-house-flipping-sector-residencial-best-flats-velzia_4461585/</guid>
+      <title>CaixaBank insta la subasta de un 'Mercadona' de Rodrigo Rato por una deuda de 2,3 M</title>
+      <link>https://www.elconfidencial.com/inmobiliario/2026-11-18/rodrigo-rato-deuda-subasta-mercadona-castellanos-guell-pasquin-lazard-caixabank_4465801/</link>
+      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/2026-11-18/rodrigo-rato-deuda-subasta-mercadona-castellanos-guell-pasquin-lazard-caixabank_4465801/</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -172,9 +172,9 @@
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>El 'peaje' por cambiar de piso: un contrato nuevo sale mucho más caro que renovar</title>
-      <link>https://www.elconfidencial.com/inmobiliario/residencial/2026-11-18/alquiler-arrendamiento-renta-inquilino-caixabank-research_4464561/</link>
-      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/residencial/2026-11-18/alquiler-arrendamiento-renta-inquilino-caixabank-research_4464561/</guid>
+      <title>El 'house flipping' gripa: otro de los referentes del sector se ve obligado a bajar precios</title>
+      <link>https://www.elconfidencial.com/inmobiliario/residencial/2026-11-18/casas-lujo-house-flipping-sector-residencial-best-flats-velzia_4461585/</link>
+      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/residencial/2026-11-18/casas-lujo-house-flipping-sector-residencial-best-flats-velzia_4461585/</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -232,15 +232,15 @@
       <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>La ola de jubilaciones en el campo allana el desembarco récord de capital extranjero</title>
-      <link>https://www.elconfidencial.com/inmobiliario/inversiones-alternativas/2026-11-09/inmobiliario-fincas-rusticas-agricolas-jll-transferencia_4419670/</link>
-      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/inversiones-alternativas/2026-11-09/inmobiliario-fincas-rusticas-agricolas-jll-transferencia_4419670/</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>De la especulación a priorizar la vivienda: el giro regulatorio para desbloquear la red eléctrica</title>
       <link>https://www.elconfidencial.com/inmobiliario/2026-11-09/electricidad-viviendas-promotores-inmobiliarios-potencia_4434733/</link>
       <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/2026-11-09/electricidad-viviendas-promotores-inmobiliarios-potencia_4434733/</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>La ola de jubilaciones en el campo allana el desembarco récord de capital extranjero</title>
+      <link>https://www.elconfidencial.com/inmobiliario/inversiones-alternativas/2026-11-09/inmobiliario-fincas-rusticas-agricolas-jll-transferencia_4419670/</link>
+      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/inversiones-alternativas/2026-11-09/inmobiliario-fincas-rusticas-agricolas-jll-transferencia_4419670/</guid>
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
