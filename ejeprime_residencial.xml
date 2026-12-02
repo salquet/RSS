@@ -5,13 +5,21 @@
     <link>https://www.ejeprime.com/residencial</link>
     <description>Noticias sobre promociones residenciales - EjePrime</description>
     <language>es</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:05:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 04:12:29 +0000</lastBuildDate>
     <atom:link href="https://www.ejeprime.com/residencial" rel="self" type="application/rss+xml" />
+    <item>
+      <title>El grupo español La Farm RE ‘resucita’ una exclusiva urbanización en Segovia con 318 viviendas</title>
+      <link>https://www.ejeprime.com/residencial/el-grupo-espanol-la-farm-re-resucita-una-exclusiva-urbanizacion-en-segovia-con-318-viviendas</link>
+      <guid isPermaLink="true">https://www.ejeprime.com/residencial/el-grupo-espanol-la-farm-re-resucita-una-exclusiva-urbanizacion-en-segovia-con-318-viviendas</guid>
+      <pubDate>Wed, 02 Dec 2026 04:12:29 +0000</pubDate>
+    </item>
     <item>
       <title>AT Capital y Layetana Living invierten 125 millones en un proyecto residencial en Bilbao</title>
       <link>https://www.ejeprime.com/residencial/at-capital-y-layetana-living-adquieren-un-suelo-residencial-en-bilbao-por-125-millones</link>
       <guid isPermaLink="true">https://www.ejeprime.com/residencial/at-capital-y-layetana-living-adquieren-un-suelo-residencial-en-bilbao-por-125-millones</guid>
-      <pubDate>Mon, 30 Nov 2026 20:05:17 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 15:42:00 +0000</pubDate>
+      <description>El complejo contará con 322 viviendas libres distribuidas en dos edificios de 16 y 14 plantas, con una edificabilidad sobre rasante de unos 29.400 metros cuadrados. Esta operación es la segunda inversión de la joint venture.</description>
+      <dc:creator>EjePrime</dc:creator>
     </item>
     <item>
       <title>España necesitaría más de 548.000 plazas de Pbsa para atender la actual demanda</title>
@@ -195,14 +203,6 @@
       <guid isPermaLink="true">https://www.ejeprime.com/residencial/arcano-financia-2-proyectos-de-salas-con-100-viviendas-de-alquiler-asequible-y-vpo-en-pozuelo</guid>
       <pubDate>Tue, 17 Nov 2026 13:45:00 +0000</pubDate>
       <description>La firma aportará, con su vehículo Spanish Urban Development en el marco de un instrumento del BEI para impulsar proyectos de desarrollo urbano sostenible, 11,6 millones mediante deuda senior en una inversión total de 20 millones.</description>
-      <dc:creator>EjePrime</dc:creator>
-    </item>
-    <item>
-      <title>La compraventa de viviendas cae el 13,4% en septiembre su mayor descenso en más de dos años</title>
-      <link>https://www.ejeprime.com/residencial/la-compraventa-de-viviendas-cae-el-134-en-septiembre-su-mayor-caida-en-mas-de-dos-anos</link>
-      <guid isPermaLink="true">https://www.ejeprime.com/residencial/la-compraventa-de-viviendas-cae-el-134-en-septiembre-su-mayor-caida-en-mas-de-dos-anos</guid>
-      <pubDate>Tue, 17 Nov 2026 09:08:00 +0000</pubDate>
-      <description>Sería el noveno deterioro en este año. Las operaciones sobre viviendas nuevas bajaron un 11,6%, hasta las 12.145 transacciones. Las de segunda mano disminuyeron de manera más pronunciada, un 14%, hasta las 42.403 operaciones.</description>
       <dc:creator>EjePrime</dc:creator>
     </item>
   </channel>
