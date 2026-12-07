@@ -5,13 +5,29 @@
     <link>https://www.ejeprime.com/residencial</link>
     <description>Noticias sobre promociones residenciales - EjePrime</description>
     <language>es</language>
-    <lastBuildDate>Sun, 06 Dec 2026 16:15:52 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 20:39:32 +0000</lastBuildDate>
     <atom:link href="https://www.ejeprime.com/residencial" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Las compraventas e hipotecas sobre viviendas caen un 20% en octubre, según los registradores</title>
+      <link>https://www.ejeprime.com/residencial/las-compraventas-e-hipotecas-sobre-viviendas-caen-un-20-en-octubre-segun-los-registradores</link>
+      <guid isPermaLink="true">https://www.ejeprime.com/residencial/las-compraventas-e-hipotecas-sobre-viviendas-caen-un-20-en-octubre-segun-los-registradores</guid>
+      <pubDate>Mon, 07 Dec 2026 20:39:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>UCI se adhiere a la ‘European Housing Alliance’ para impulsar el acceso a vivienda asequible</title>
+      <link>https://www.ejeprime.com/residencial/uci-se-adhiere-a-la-european-housing-alliance-para-impulsar-el-acceso-a-vivienda-asequible</link>
+      <guid isPermaLink="true">https://www.ejeprime.com/residencial/uci-se-adhiere-a-la-european-housing-alliance-para-impulsar-el-acceso-a-vivienda-asequible</guid>
+      <pubDate>Mon, 07 Dec 2026 10:55:00 +0000</pubDate>
+      <description>La entidad aportará su experiencia en financiación sostenible para contribuir al desarrollo de soluciones que favorezcan la movilización de capital privado, amplíen la oferta e impulsen la rehabilitación del parque residencial.</description>
+      <dc:creator>EjePrime</dc:creator>
+    </item>
     <item>
       <title>Los precios de la vivienda se incrementan un 13% interanual en noviembre, según Tinsa</title>
       <link>https://www.ejeprime.com/residencial/los-precios-de-la-vivienda-se-incrementan-un-13-interanual-en-noviembre-segun-tinsa</link>
       <guid isPermaLink="true">https://www.ejeprime.com/residencial/los-precios-de-la-vivienda-se-incrementan-un-13-interanual-en-noviembre-segun-tinsa</guid>
-      <pubDate>Sun, 06 Dec 2026 16:15:52 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 14:14:00 +0000</pubDate>
+      <description>Su evolución es 8,6 puntos mayor que la inflación. Sin embargo, por cuarto mes consecutivo aumentan menos del 1%, una cota que fue superada de forma continuada en el primer semestre y que incide en la tendencia de desaceleración.</description>
+      <dc:creator>EjePrime</dc:creator>
     </item>
     <item>
       <title>Los precios residenciales moderan su alza en el tercer trimestre hasta el 11,9%, según el INE</title>
@@ -187,22 +203,6 @@
       <guid isPermaLink="true">https://www.ejeprime.com/residencial/los-visados-de-obra-nueva-de-vivienda-crecen-el-109-hasta-julio-con-93200-unidades</guid>
       <pubDate>Fri, 20 Nov 2026 16:20:00 +0000</pubDate>
       <description>Los certificados de fin de obra alcanzaron las 60.072 casas entre enero y julio, un 13,9% más que en el mismo periodo de 2025 y el dato más alto desde 2012, lo que podría elevar la cifra por encima de 100.000 a 31 de diciembre.</description>
-      <dc:creator>EjePrime</dc:creator>
-    </item>
-    <item>
-      <title>StepHouse cierra el curso académico con una ocupación media superior al 93% en sus 11 Pbsa</title>
-      <link>https://www.ejeprime.com/residencial/stephouse-cierra-el-curso-academico-con-una-ocupacion-media-superior-al-93-en-sus-11-pbsa</link>
-      <guid isPermaLink="true">https://www.ejeprime.com/residencial/stephouse-cierra-el-curso-academico-con-una-ocupacion-media-superior-al-93-en-sus-11-pbsa</guid>
-      <pubDate>Fri, 20 Nov 2026 15:55:00 +0000</pubDate>
-      <description>Desde su lanzamiento en marzo de 2025, la compañía ha pasado de nueve residencias y alrededor de 3.500 camas a 11 complejos y más de 4.100 camas. Dispone de cuatro infraestructuras en Madrid y otras siete en la Península Ibérica.</description>
-      <dc:creator>EjePrime</dc:creator>
-    </item>
-    <item>
-      <title>El Ayuntamiento de Barcelona cede suelo a HMB para levantar 410 pisos de alquiler asequible</title>
-      <link>https://www.ejeprime.com/residencial/el-ayuntamiento-de-barcelona-cede-suelo-a-hmb-para-levantar-410-pisos-de-alquiler-asequible</link>
-      <guid isPermaLink="true">https://www.ejeprime.com/residencial/el-ayuntamiento-de-barcelona-cede-suelo-a-hmb-para-levantar-410-pisos-de-alquiler-asequible</guid>
-      <pubDate>Fri, 20 Nov 2026 09:18:00 +0000</pubDate>
-      <description>La cesión de solares se realiza en derecho de superficie durante 75 años manteniendo la titularidad municipal. Actualmente hay 331 viviendas en fase de ejecución y otros tres solares en estudio para construir otras 528 unidades.</description>
       <dc:creator>EjePrime</dc:creator>
     </item>
   </channel>
