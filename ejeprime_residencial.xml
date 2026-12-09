@@ -5,13 +5,21 @@
     <link>https://www.ejeprime.com/residencial</link>
     <description>Noticias sobre promociones residenciales - EjePrime</description>
     <language>es</language>
-    <lastBuildDate>Tue, 08 Dec 2026 19:25:20 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 22:14:27 +0000</lastBuildDate>
     <atom:link href="https://www.ejeprime.com/residencial" rel="self" type="application/rss+xml" />
+    <item>
+      <title>El Ayuntamiento de Madrid licita 12 suelos municipales para promover 240 viviendas libres</title>
+      <link>https://www.ejeprime.com/residencial/el-ayuntamiento-de-madrid-impulsa-la-puesta-en-el-mercado-de-12-parcelas-municipales</link>
+      <guid isPermaLink="true">https://www.ejeprime.com/residencial/el-ayuntamiento-de-madrid-impulsa-la-puesta-en-el-mercado-de-12-parcelas-municipales</guid>
+      <pubDate>Wed, 09 Dec 2026 22:14:27 +0000</pubDate>
+    </item>
     <item>
       <title>Las compraventas e hipotecas sobre viviendas caen un 20% en octubre, según los registradores</title>
       <link>https://www.ejeprime.com/residencial/las-compraventas-e-hipotecas-sobre-viviendas-caen-un-20-en-octubre-segun-los-registradores</link>
       <guid isPermaLink="true">https://www.ejeprime.com/residencial/las-compraventas-e-hipotecas-sobre-viviendas-caen-un-20-en-octubre-segun-los-registradores</guid>
-      <pubDate>Tue, 08 Dec 2026 19:25:20 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 16:48:00 +0000</pubDate>
+      <description>Todas las comunidades autónomas experimentan descensos. Por lo que respecta a las compraventas, País Vasco, Cantabria e Islas Baleares se situaron en los puestos de cabeza con los más acentuados, superando el 30% frente a 2025.</description>
+      <dc:creator>EjePrime</dc:creator>
     </item>
     <item>
       <title>UCI se adhiere a la ‘European Housing Alliance’ para impulsar el acceso a vivienda asequible</title>
@@ -195,14 +203,6 @@
       <guid isPermaLink="true">https://www.ejeprime.com/residencial/madrid-aprueba-la-ley-lider-que-reducira-a-la-mitad-los-plazos-en-tramites-urbanisticos</guid>
       <pubDate>Fri, 20 Nov 2026 17:19:00 +0000</pubDate>
       <description>La Asamblea regional aprueba el proyecto con el fin de facilitar la actividad inmobilaria. La norma simplifica la clasificación del suelo, que pasará de 5 categorías a 3: urbanizado, rural protegido y rural no protegido.</description>
-      <dc:creator>EjePrime</dc:creator>
-    </item>
-    <item>
-      <title>Los visados de obra nueva de vivienda crecen el 10,9% hasta julio con 93.200 unidades</title>
-      <link>https://www.ejeprime.com/residencial/los-visados-de-obra-nueva-de-vivienda-crecen-el-109-hasta-julio-con-93200-unidades</link>
-      <guid isPermaLink="true">https://www.ejeprime.com/residencial/los-visados-de-obra-nueva-de-vivienda-crecen-el-109-hasta-julio-con-93200-unidades</guid>
-      <pubDate>Fri, 20 Nov 2026 16:20:00 +0000</pubDate>
-      <description>Los certificados de fin de obra alcanzaron las 60.072 casas entre enero y julio, un 13,9% más que en el mismo periodo de 2025 y el dato más alto desde 2012, lo que podría elevar la cifra por encima de 100.000 a 31 de diciembre.</description>
       <dc:creator>EjePrime</dc:creator>
     </item>
   </channel>
