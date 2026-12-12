@@ -5,13 +5,21 @@
     <link>https://www.ejeprime.com/residencial</link>
     <description>Noticias sobre promociones residenciales - EjePrime</description>
     <language>es</language>
-    <lastBuildDate>Thu, 10 Dec 2026 23:54:46 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:19:51 +0000</lastBuildDate>
     <atom:link href="https://www.ejeprime.com/residencial" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mistral, la Socimi de Mata y Llorente, refuerza su apuesta por el lujo y hace caja con Atom</title>
+      <link>https://www.ejeprime.com/residencial/mistral-la-socimi-de-mata-y-llorente-refuerza-su-apuesta-por-el-lujo-y-hace-caja-con-atom</link>
+      <guid isPermaLink="true">https://www.ejeprime.com/residencial/mistral-la-socimi-de-mata-y-llorente-refuerza-su-apuesta-por-el-lujo-y-hace-caja-con-atom</guid>
+      <pubDate>Sat, 12 Dec 2026 00:19:51 +0000</pubDate>
+    </item>
     <item>
       <title>El Ayuntamiento de la capital autoriza de forma definitiva la urbanización de Ermita del Santo</title>
       <link>https://www.ejeprime.com/residencial/el-ayuntamiento-de-la-capital-autoriza-de-forma-definitiva-la-urbanizacion-de-ermita-del-santo</link>
       <guid isPermaLink="true">https://www.ejeprime.com/residencial/el-ayuntamiento-de-la-capital-autoriza-de-forma-definitiva-la-urbanizacion-de-ermita-del-santo</guid>
-      <pubDate>Thu, 10 Dec 2026 23:54:46 +0000</pubDate>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 +0000</pubDate>
+      <description>El nuevo espacio prevé la construcción de 530 viviendas, de las cuales 159, el 28%, estarán sujetas a algún tipo de protección. Contempla además cerca de 11.000 metros cuadrados de áreas estanciales y zonas libres arboladas.</description>
+      <dc:creator>EjePrime</dc:creator>
     </item>
     <item>
       <title>La Comunidad de Madrid aprueba 104,5 millones para el desarrollo de Valdecarros</title>
@@ -195,14 +203,6 @@
       <guid isPermaLink="true">https://www.ejeprime.com/residencial/el-gobierno-apura-la-campana-para-aprobar-medidas-fiscales-cuya-recaudacion-vaya-a-vivienda</guid>
       <pubDate>Tue, 24 Nov 2026 16:31:00 +0000</pubDate>
       <description>El Ejecutivo prorroga un año más el impuesto a la banca para recaudar 1.400 millones adicionales, que se destinarán a residencial y que estarán supeditados a la negociación con las comunidades para acordar el reparto final.</description>
-      <dc:creator>EjePrime</dc:creator>
-    </item>
-    <item>
-      <title>Fiera formaliza un préstamo de 34 millones a Pro-Red para un activo de Pbsa en Madrid</title>
-      <link>https://www.ejeprime.com/residencial/fiera-formaliza-un-prestamo-de-34-millones-de-euros-a-pro-red-para-un-activo-de-pbsa-en-madrid</link>
-      <guid isPermaLink="true">https://www.ejeprime.com/residencial/fiera-formaliza-un-prestamo-de-34-millones-de-euros-a-pro-red-para-un-activo-de-pbsa-en-madrid</guid>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
-      <description>El futuro inmueble, en obras, se encuentra en el distrito de San Blas-Canillejas y ofrecerá 415 camas tras su apertura, prevista para septiembre de 2028. Su desarrollo corre a cargo de la antigua Promiris en alianza con Besix Red.</description>
       <dc:creator>EjePrime</dc:creator>
     </item>
   </channel>
