@@ -5,13 +5,21 @@
     <link>https://www.ejeprime.com/residencial</link>
     <description>Noticias sobre promociones residenciales - EjePrime</description>
     <language>es</language>
-    <lastBuildDate>Sun, 13 Dec 2026 22:43:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 03:24:22 +0000</lastBuildDate>
     <atom:link href="https://www.ejeprime.com/residencial" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Triodos dispara un 82% su negocio inmobiliario tras dejar la concesión de hipotecas en España</title>
+      <link>https://www.ejeprime.com/residencial/triodos-dispara-un-82-su-negocio-inmobiliario-tras-dejar-la-concesion-de-hipotecas-en-espana</link>
+      <guid isPermaLink="true">https://www.ejeprime.com/residencial/triodos-dispara-un-82-su-negocio-inmobiliario-tras-dejar-la-concesion-de-hipotecas-en-espana</guid>
+      <pubDate>Tue, 15 Dec 2026 03:24:22 +0000</pubDate>
+    </item>
     <item>
       <title>Mistral, la Socimi de Mata y Llorente, refuerza su apuesta por el lujo y hace caja con Atom</title>
       <link>https://www.ejeprime.com/residencial/mistral-la-socimi-de-mata-y-llorente-refuerza-su-apuesta-por-el-lujo-y-hace-caja-con-atom</link>
       <guid isPermaLink="true">https://www.ejeprime.com/residencial/mistral-la-socimi-de-mata-y-llorente-refuerza-su-apuesta-por-el-lujo-y-hace-caja-con-atom</guid>
-      <pubDate>Sun, 13 Dec 2026 22:43:28 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 17:42:00 +0000</pubDate>
+      <description>El vehículo, participado también por Salomón Rondón, aprueba la compra de la sociedad dueña de las viviendas de Barceló 5, en el barrio de Justicia (Madrid), y se desprende del 80% de su participación en Atom por 14,7 millones.</description>
+      <dc:creator>R.R.</dc:creator>
     </item>
     <item>
       <title>El Ayuntamiento de la capital autoriza de forma definitiva la urbanización de Ermita del Santo</title>
@@ -196,14 +204,6 @@
       <pubDate>Wed, 25 Nov 2026 05:00:00 +0000</pubDate>
       <description>La compañía, con más 50 años en el inmobiliario marbellí en los que ha desarrollado más de 600 viviendas, tiene en estos momentos 310 en cartera entre proyectos en construcción y futuras promociones en San Pedro Alcántara.</description>
       <dc:creator>M. Martínez García</dc:creator>
-    </item>
-    <item>
-      <title>El Gobierno apura la campaña para aprobar medidas fiscales cuya recaudación vaya a vivienda</title>
-      <link>https://www.ejeprime.com/residencial/el-gobierno-apura-la-campana-para-aprobar-medidas-fiscales-cuya-recaudacion-vaya-a-vivienda</link>
-      <guid isPermaLink="true">https://www.ejeprime.com/residencial/el-gobierno-apura-la-campana-para-aprobar-medidas-fiscales-cuya-recaudacion-vaya-a-vivienda</guid>
-      <pubDate>Tue, 24 Nov 2026 16:31:00 +0000</pubDate>
-      <description>El Ejecutivo prorroga un año más el impuesto a la banca para recaudar 1.400 millones adicionales, que se destinarán a residencial y que estarán supeditados a la negociación con las comunidades para acordar el reparto final.</description>
-      <dc:creator>EjePrime</dc:creator>
     </item>
   </channel>
 </rss>
