@@ -5,13 +5,21 @@
     <link>https://www.ejeprime.com/residencial</link>
     <description>Noticias sobre promociones residenciales - EjePrime</description>
     <language>es</language>
-    <lastBuildDate>Wed, 16 Dec 2026 17:51:36 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:05:35 +0000</lastBuildDate>
     <atom:link href="https://www.ejeprime.com/residencial" rel="self" type="application/rss+xml" />
+    <item>
+      <title>El TSJM desestima la demanda de Trinitario Casanova sobre los derechos de Madrid Nuevo Norte</title>
+      <link>https://www.ejeprime.com/residencial/el-tsjm-desestima-la-demanda-de-trinitario-casanova-sobre-los-derechos-de-madrid-nuevo-norte</link>
+      <guid isPermaLink="true">https://www.ejeprime.com/residencial/el-tsjm-desestima-la-demanda-de-trinitario-casanova-sobre-los-derechos-de-madrid-nuevo-norte</guid>
+      <pubDate>Thu, 17 Dec 2026 14:05:35 +0000</pubDate>
+    </item>
     <item>
       <title>La compraventa de viviendas cae en octubre un 22,5%, el mayor descenso en tres años</title>
       <link>https://www.ejeprime.com/residencial/la-compraventa-de-viviendas-cae-en-octubre-un-225-el-mayor-descenso-en-tres-anos</link>
       <guid isPermaLink="true">https://www.ejeprime.com/residencial/la-compraventa-de-viviendas-cae-en-octubre-un-225-el-mayor-descenso-en-tres-anos</guid>
-      <pubDate>Wed, 16 Dec 2026 17:51:36 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 15:33:00 +0000</pubDate>
+      <description>Se ha producido una bajada tanto de las operaciones sobre nuevas residencias en un 17,7% hasta alcanzar un total de 11.665, como de las realizadas sobre inmuebles de segunda mano, en un 23,6%, hasta las 40.507 transacciones.</description>
+      <dc:creator>EjePrme</dc:creator>
     </item>
     <item>
       <title>Bbva estima que el precio de la vivienda suba el 6,2% en 2027 y se reduzca al 3,9% en 2028</title>
@@ -196,14 +204,6 @@
       <pubDate>Fri, 27 Nov 2026 05:00:00 +0000</pubDate>
       <description>EjePrime analiza las medidas de las cuatro principales fuerzas políticas que concurren a las elecciones del próximo domingo, con iniciativas dispares para aumentar el parque público y mejorar de ese modo el acceso a una casa.</description>
       <dc:creator>M. Martínez García</dc:creator>
-    </item>
-    <item>
-      <title>El precio de la vivienda crece el 6,9% en Madrid y un 4,9% en Barcelona, según Gloval</title>
-      <link>https://www.ejeprime.com/residencial/el-precio-de-la-vivienda-crece-el-69-en-madrid-frente-al-49-que-se-registra-en-barcelona</link>
-      <guid isPermaLink="true">https://www.ejeprime.com/residencial/el-precio-de-la-vivienda-crece-el-69-en-madrid-frente-al-49-que-se-registra-en-barcelona</guid>
-      <pubDate>Thu, 26 Nov 2026 15:15:00 +0000</pubDate>
-      <description>El área metropolitana de la capital aumenta el precio de sus inmuebles hasta septiembre un 13,3% interanual, mientras que en la ciudad catalana se registra una subida en 12 meses del 12,8%, hasta 3.347 euros por metro cuadrado.</description>
-      <dc:creator>EjePrime</dc:creator>
     </item>
   </channel>
 </rss>
