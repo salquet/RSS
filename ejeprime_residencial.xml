@@ -5,13 +5,21 @@
     <link>https://www.ejeprime.com/residencial</link>
     <description>Noticias sobre promociones residenciales - EjePrime</description>
     <language>es</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:05:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:43:31 +0000</lastBuildDate>
     <atom:link href="https://www.ejeprime.com/residencial" rel="self" type="application/rss+xml" />
     <item>
-      <title>El TSJM desestima la demanda de Trinitario Casanova sobre los derechos de Madrid Nuevo Norte</title>
-      <link>https://www.ejeprime.com/residencial/el-tsjm-desestima-la-demanda-de-trinitario-casanova-sobre-los-derechos-de-madrid-nuevo-norte</link>
-      <guid isPermaLink="true">https://www.ejeprime.com/residencial/el-tsjm-desestima-la-demanda-de-trinitario-casanova-sobre-los-derechos-de-madrid-nuevo-norte</guid>
-      <pubDate>Thu, 17 Dec 2026 14:05:35 +0000</pubDate>
+      <title>La firma de hipotecas cae casi un 20% en octubre hasta 41.626 préstamos</title>
+      <link>https://www.ejeprime.com/residencial/la-firma-de-hipotecas-cae-casi-un-20-en-octubre-hasta-41626-prestamos</link>
+      <guid isPermaLink="true">https://www.ejeprime.com/residencial/la-firma-de-hipotecas-cae-casi-un-20-en-octubre-hasta-41626-prestamos</guid>
+      <pubDate>Fri, 18 Dec 2026 13:43:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>El BCE sube los tipos 25 puntos y endurece el acceso a las hipotecas para vivienda</title>
+      <link>https://www.ejeprime.com/residencial/la-subida-de-tipos-del-bce-endurece-el-acceso-a-las-hipotecas-de-un-buen-numero-de-compradores</link>
+      <guid isPermaLink="true">https://www.ejeprime.com/residencial/la-subida-de-tipos-del-bce-endurece-el-acceso-a-las-hipotecas-de-un-buen-numero-de-compradores</guid>
+      <pubDate>Thu, 17 Dec 2026 17:35:00 +0000</pubDate>
+      <description>Tras el cierre de noviembre, donde el Euríbor alcanzó el 3,31%, se espera un incremento adicional a lo largo de diciembre, lo que se sumará al aumento de los precios. Adicae reclama medidas de apoyo en el acceso a vivienda.</description>
+      <dc:creator>J. G.</dc:creator>
     </item>
     <item>
       <title>La compraventa de viviendas cae en octubre un 22,5%, el mayor descenso en tres años</title>
@@ -196,14 +204,6 @@
       <pubDate>Fri, 27 Nov 2026 12:02:00 +0000</pubDate>
       <description>Durante los nueve primeros meses de 2026, la entidad ha crecido a tasas del 26% y ha empezado a trabajar con 27 nuevos promotores, financiando la construcción de un total de 5.668 viviendas, en su mayoría sostenibles y protegidas.</description>
       <dc:creator>EjePrime</dc:creator>
-    </item>
-    <item>
-      <title>El déficit de vivienda conquista las propuestas de los partidos ante la cita electoral del 29N</title>
-      <link>https://www.ejeprime.com/residencial/el-deficit-de-vivienda-conquista-las-propuestas-de-los-partidos-ante-la-cita-electoral-del-29n</link>
-      <guid isPermaLink="true">https://www.ejeprime.com/residencial/el-deficit-de-vivienda-conquista-las-propuestas-de-los-partidos-ante-la-cita-electoral-del-29n</guid>
-      <pubDate>Fri, 27 Nov 2026 05:00:00 +0000</pubDate>
-      <description>EjePrime analiza las medidas de las cuatro principales fuerzas políticas que concurren a las elecciones del próximo domingo, con iniciativas dispares para aumentar el parque público y mejorar de ese modo el acceso a una casa.</description>
-      <dc:creator>M. Martínez García</dc:creator>
     </item>
   </channel>
 </rss>
