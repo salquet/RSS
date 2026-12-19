@@ -5,13 +5,21 @@
     <link>https://www.ejeprime.com/residencial</link>
     <description>Noticias sobre promociones residenciales - EjePrime</description>
     <language>es</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:43:31 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:02:12 +0000</lastBuildDate>
     <atom:link href="https://www.ejeprime.com/residencial" rel="self" type="application/rss+xml" />
+    <item>
+      <title>La Moraleja se afianza como la zona de vivienda prime de Madrid, con el eje de la A-6 en caída</title>
+      <link>https://www.ejeprime.com/residencial/la-moraleja-se-afianza-como-la-zona-de-vivienda-prime-de-madrid-con-el-eje-de-la-a-6-en-caida</link>
+      <guid isPermaLink="true">https://www.ejeprime.com/residencial/la-moraleja-se-afianza-como-la-zona-de-vivienda-prime-de-madrid-con-el-eje-de-la-a-6-en-caida</guid>
+      <pubDate>Sat, 19 Dec 2026 13:02:12 +0000</pubDate>
+    </item>
     <item>
       <title>La firma de hipotecas cae casi un 20% en octubre hasta 41.626 préstamos</title>
       <link>https://www.ejeprime.com/residencial/la-firma-de-hipotecas-cae-casi-un-20-en-octubre-hasta-41626-prestamos</link>
       <guid isPermaLink="true">https://www.ejeprime.com/residencial/la-firma-de-hipotecas-cae-casi-un-20-en-octubre-hasta-41626-prestamos</guid>
-      <pubDate>Fri, 18 Dec 2026 13:43:31 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 09:18:00 +0000</pubDate>
+      <description>Los préstamos hipotecarios descienden en el décimo mes del año y rompen con dos meses consecutivos de ascensos interanuales. El plazo medio se situó en los 25 años y el importe subió un 4,7% interanual, hasta los 177.093 euros.</description>
+      <dc:creator>EjePrime</dc:creator>
     </item>
     <item>
       <title>El BCE sube los tipos 25 puntos y endurece el acceso a las hipotecas para vivienda</title>
@@ -195,14 +203,6 @@
       <guid isPermaLink="true">https://www.ejeprime.com/residencial/espana-necesitaria-mas-de-548000-plazas-de-pbsa-para-atender-la-actual-demanda</guid>
       <pubDate>Mon, 30 Nov 2026 13:15:00 +0000</pubDate>
       <description>El conjunto de la Península Ibérica incorporará 21.000 camas hasta 2027, de las cuales 12.000 serán en territorio nacional y 9.000 en Portugal. Pese ello, la tasa de cobertura se mantendrá entre las más bajas de Europa con el 8%.</description>
-      <dc:creator>EjePrime</dc:creator>
-    </item>
-    <item>
-      <title>Kutxabank acelera en el negocio promotor con un volumen de financiación de 900 millones</title>
-      <link>https://www.ejeprime.com/residencial/kutxabank-acelera-en-el-negocio-promotor-con-un-volumen-de-financiacion-de-900-millones</link>
-      <guid isPermaLink="true">https://www.ejeprime.com/residencial/kutxabank-acelera-en-el-negocio-promotor-con-un-volumen-de-financiacion-de-900-millones</guid>
-      <pubDate>Fri, 27 Nov 2026 12:02:00 +0000</pubDate>
-      <description>Durante los nueve primeros meses de 2026, la entidad ha crecido a tasas del 26% y ha empezado a trabajar con 27 nuevos promotores, financiando la construcción de un total de 5.668 viviendas, en su mayoría sostenibles y protegidas.</description>
       <dc:creator>EjePrime</dc:creator>
     </item>
   </channel>
