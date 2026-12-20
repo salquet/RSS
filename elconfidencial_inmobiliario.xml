@@ -5,8 +5,15 @@
     <link>https://www.elconfidencial.com/inmobiliario/</link>
     <description>Noticias inmobiliarias de El Confidencial</description>
     <language>es</language>
-    <lastBuildDate>Sat, 19 Dec 2026 13:02:12 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:09:03 +0000</lastBuildDate>
     <atom:link href="https://www.elconfidencial.com/inmobiliario/" rel="self" type="application/rss+xml" />
+    <item>
+      <title>La tecnología española que garantiza la seguridad del AVE japonés (y España apenas usa)</title>
+      <link>https://www.elconfidencial.com/inmobiliario/residencial/2026-12-20/ave-japon-ingenieria-espanola-euroconsult_4488137/</link>
+      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/residencial/2026-12-20/ave-japon-ingenieria-espanola-euroconsult_4488137/</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <description>La historia de Euroconsult NT encierra una paradoja: desarrolló un sistema capaz de inspeccionar túneles y vías con precisión milimétrica que no se está empleando en España y, sin embargo, está implantado en el AVE más seguro del mundo</description>
+    </item>
     <item>
       <title>La firma de hipotecas se hunde un 19,6% en octubre, su mayor caída desde mayo de 2024</title>
       <link>https://www.elconfidencial.com/inmobiliario/2026-12-18/hipotecas-vivienda-caen-octubre-1hms_4487431/</link>
@@ -61,7 +68,12 @@
       <link>https://www.elconfidencial.com/inmobiliario/2026-12-17/la-justicia-determina-que-no-existen-derechos-de-reversion-sobre-los-terrenos-de-madrid-nuevo-norte_4486362/</link>
       <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/2026-12-17/la-justicia-determina-que-no-existen-derechos-de-reversion-sobre-los-terrenos-de-madrid-nuevo-norte_4486362/</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>El TSJM desestima el recurso de Baraka y la Asociación No Abuso y rechaza la indemnización millonaria. El hólding de Trinitario Casanova recurrirá el fallo</description>
+    </item>
+    <item>
+      <title>La sociedad tras el rascacielos de lujo Gran Delfín de Benidorm, en concurso de acreedores</title>
+      <link>https://www.elconfidencial.com/inmobiliario/2026-12-17/benidorm-rascacielos-pisos-costa-delfin-tower-goya-real-estate-gran-delfin-activos-precios_4483881/</link>
+      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/2026-12-17/benidorm-rascacielos-pisos-costa-delfin-tower-goya-real-estate-gran-delfin-activos-precios_4483881/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Argis echa raíces en Tetuán con otras 25 viviendas desde 431.000 euros</title>
@@ -76,21 +88,9 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>La sociedad tras el rascacielos de lujo Gran Delfín de Benidorm, en concurso de acreedores</title>
-      <link>https://www.elconfidencial.com/inmobiliario/2026-12-17/benidorm-rascacielos-pisos-costa-delfin-tower-goya-real-estate-gran-delfin-activos-precios_4483881/</link>
-      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/2026-12-17/benidorm-rascacielos-pisos-costa-delfin-tower-goya-real-estate-gran-delfin-activos-precios_4483881/</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>La compra de viviendas se desploma un 22,4% en octubre, su mayor caída en tres años</title>
       <link>https://www.elconfidencial.com/inmobiliario/2026-12-16/vivienda-hipotecas-compraventa_4485545/</link>
       <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/2026-12-16/vivienda-hipotecas-compraventa_4485545/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Madrid y Barcelona, dos recetas opuestas ante una crisis de la vivienda que se desborda en la capital</title>
-      <link>https://www.elconfidencial.com/inmobiliario/residencial/2026-12-16/vivienda-barrioradar-madrid-barcelona-inflacion-sorpaso_4476221/</link>
-      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/residencial/2026-12-16/vivienda-barrioradar-madrid-barcelona-inflacion-sorpaso_4476221/</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -106,15 +106,21 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Madrid y Barcelona, dos recetas opuestas ante una crisis de la vivienda que se desborda en la capital</title>
+      <link>https://www.elconfidencial.com/inmobiliario/residencial/2026-12-16/vivienda-barrioradar-madrid-barcelona-inflacion-sorpaso_4476221/</link>
+      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/residencial/2026-12-16/vivienda-barrioradar-madrid-barcelona-inflacion-sorpaso_4476221/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Alertan a Bruselas del intento del Real Madrid de cobrar 20 M por los 'parkings' del Bernabéu</title>
       <link>https://www.elconfidencial.com/inmobiliario/inversiones-alternativas/2026-12-15/parking-bernabeu-comision-europea-almeida_4484347/</link>
       <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/inversiones-alternativas/2026-12-15/parking-bernabeu-comision-europea-almeida_4484347/</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Aklea lanza un vehículo de deuda de 30 millones para financiar la adquisición de suelo finalista</title>
-      <link>https://www.elconfidencial.com/inmobiliario/suelo/2026-12-15/aklea-vehiculo-deuda-compra-suelo-finalista_4484254/</link>
-      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/suelo/2026-12-15/aklea-vehiculo-deuda-compra-suelo-finalista_4484254/</guid>
+      <title>Bruselas analiza posibles ayudas públicas al Madrid por la recalificación de los terrenos de Valdebebas</title>
+      <link>https://www.elconfidencial.com/inmobiliario/inversiones-alternativas/2026-12-15/europa-real-madrid-ayudas-ilegales-valdebebas_4484238/</link>
+      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/inversiones-alternativas/2026-12-15/europa-real-madrid-ayudas-ilegales-valdebebas_4484238/</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -142,15 +148,15 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>De Miami Beach al barrio de Salamanca: el nuevo uso del palacete oculto de dos inversores mexicanos</title>
-      <link>https://www.elconfidencial.com/inmobiliario/2026-12-11/casas-lujo-castello-mexicanos-inversores-palacetes_4480404/</link>
-      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/2026-12-11/casas-lujo-castello-mexicanos-inversores-palacetes_4480404/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>A subasta el chalé en Boadilla del nieto del fundador de Banca March por sus deudas con Hacienda</title>
       <link>https://www.elconfidencial.com/inmobiliario/residencial/2026-12-11/subasta-chale-boadilla-monte-madrid-banca-march-deudas-hacienda_4481257/</link>
       <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/residencial/2026-12-11/subasta-chale-boadilla-monte-madrid-banca-march-deudas-hacienda_4481257/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>De Miami Beach al barrio de Salamanca: el nuevo uso del palacete oculto de dos inversores mexicanos</title>
+      <link>https://www.elconfidencial.com/inmobiliario/2026-12-11/casas-lujo-castello-mexicanos-inversores-palacetes_4480404/</link>
+      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/2026-12-11/casas-lujo-castello-mexicanos-inversores-palacetes_4480404/</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -160,15 +166,15 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>"Tenemos que dejar de llamar fondos buitre a quienes queremos atraer"</title>
-      <link>https://www.elconfidencial.com/inmobiliario/residencial/2026-12-09/carolina-roca-presidenta-asprima-promotores-viviendas-precios_4478752/</link>
-      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/residencial/2026-12-09/carolina-roca-presidenta-asprima-promotores-viviendas-precios_4478752/</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Al lado de Netflix y el Cholo, los Capriles eligen Tres Cantos para su primer alquiler temporal</title>
       <link>https://www.elconfidencial.com/inmobiliario/inversiones-alternativas/2026-12-09/orinoquia-axel-capriles-tres-cantos-alojamientos-temporales-inmobilario-simeone-netflix_4477435/</link>
       <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/inversiones-alternativas/2026-12-09/orinoquia-axel-capriles-tres-cantos-alojamientos-temporales-inmobilario-simeone-netflix_4477435/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>"Tenemos que dejar de llamar fondos buitre a quienes queremos atraer"</title>
+      <link>https://www.elconfidencial.com/inmobiliario/residencial/2026-12-09/carolina-roca-presidenta-asprima-promotores-viviendas-precios_4478752/</link>
+      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/residencial/2026-12-09/carolina-roca-presidenta-asprima-promotores-viviendas-precios_4478752/</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -184,15 +190,15 @@
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>"Hay promociones de obra nueva que han salido a 25.000 €/m² y que va a costar vender"</title>
-      <link>https://www.elconfidencial.com/inmobiliario/residencial/2026-12-06/casas-de-lujo-barrio-de-salamanca-centro-de-madrid-barrios-prime-knight-frank-humprhey-white-carlos-zamora-daniel-caprarin_4478165/</link>
-      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/residencial/2026-12-06/casas-de-lujo-barrio-de-salamanca-centro-de-madrid-barrios-prime-knight-frank-humprhey-white-carlos-zamora-daniel-caprarin_4478165/</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>No es ático todo lo que reluce: el 75% de los que están a la venta no lo son</title>
       <link>https://www.elconfidencial.com/inmobiliario/residencial/2026-12-06/casas-de-lujo-aticos-uxban-gonzalo-robles-colliers-inmobiliario_4461689/</link>
       <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/residencial/2026-12-06/casas-de-lujo-aticos-uxban-gonzalo-robles-colliers-inmobiliario_4461689/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>"Hay promociones de obra nueva que han salido a 25.000 €/m² y que va a costar vender"</title>
+      <link>https://www.elconfidencial.com/inmobiliario/residencial/2026-12-06/casas-de-lujo-barrio-de-salamanca-centro-de-madrid-barrios-prime-knight-frank-humprhey-white-carlos-zamora-daniel-caprarin_4478165/</link>
+      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/residencial/2026-12-06/casas-de-lujo-barrio-de-salamanca-centro-de-madrid-barrios-prime-knight-frank-humprhey-white-carlos-zamora-daniel-caprarin_4478165/</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -241,12 +247,6 @@
       <title>La consultora Dils alquila 1.000 m² en Castellana 52 (Colonial) con el objetivo de asaltar el top 3 en España</title>
       <link>https://www.elconfidencial.com/inmobiliario/2026-12-02/dils-lucas-fox-consultoras-inmobiliarias-residencial-lujo-oficinas-real-estate-living_4476607/</link>
       <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/2026-12-02/dils-lucas-fox-consultoras-inmobiliarias-residencial-lujo-oficinas-real-estate-living_4476607/</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Almeida tumba la ampliación del Museo Hispano Judío de Gallardón y Hatchwell</title>
-      <link>https://www.elconfidencial.com/inmobiliario/2026-12-02/museo-judio-puja-edificio-metro-ingobernable-david-hatchwell-gallardon-koplowitz_4475429/</link>
-      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/2026-12-02/museo-judio-puja-edificio-metro-ingobernable-david-hatchwell-gallardon-koplowitz_4475429/</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
