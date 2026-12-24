@@ -5,13 +5,21 @@
     <link>https://www.ejeprime.com/residencial</link>
     <description>Noticias sobre promociones residenciales - EjePrime</description>
     <language>es</language>
-    <lastBuildDate>Wed, 23 Dec 2026 14:44:15 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:44:15 +0000</lastBuildDate>
     <atom:link href="https://www.ejeprime.com/residencial" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Vilalta Studio gana el concurso para desarrollar 19 viviendas sociales en Badalona</title>
+      <link>https://www.ejeprime.com/residencial/vilalta-studio-gana-el-concurso-para-desarrollar-19-viviendas-sociales-en-badalona</link>
+      <guid isPermaLink="true">https://www.ejeprime.com/residencial/vilalta-studio-gana-el-concurso-para-desarrollar-19-viviendas-sociales-en-badalona</guid>
+      <pubDate>Thu, 24 Dec 2026 14:44:15 +0000</pubDate>
+    </item>
     <item>
       <title>RTV Grupo Inmobiliario invierte 57 millones para el desarrollo de 167 viviendas en Cataluña</title>
       <link>https://www.ejeprime.com/residencial/rtv-grupo-inmobiliario-invierte-57-millones-para-el-desarrollo-de-167-viviendas-en-cataluna</link>
       <guid isPermaLink="true">https://www.ejeprime.com/residencial/rtv-grupo-inmobiliario-invierte-57-millones-para-el-desarrollo-de-167-viviendas-en-cataluna</guid>
-      <pubDate>Wed, 23 Dec 2026 14:44:15 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:40:00 +0000</pubDate>
+      <description>Adquiere dos suelos residenciales en L’Escala y Cornellà de Llobregat, donde desarrollará 64 y 27 viviendas. Estas compras se suman a las dos parcelas de Sant Adrià de Besòs, en el Fòrum y La Catalana, que se anunciaron en abril.</description>
+      <dc:creator>EjePrime</dc:creator>
     </item>
     <item>
       <title>Grupo Abu recibe luz verde al cambio de uso para construir 353 viviendas en Torremolinos</title>
@@ -195,14 +203,6 @@
       <guid isPermaLink="true">https://www.ejeprime.com/residencial/uci-se-adhiere-a-la-european-housing-alliance-para-impulsar-el-acceso-a-vivienda-asequible</guid>
       <pubDate>Mon, 07 Dec 2026 10:55:00 +0000</pubDate>
       <description>La entidad aportará su experiencia en financiación sostenible para contribuir al desarrollo de soluciones que favorezcan la movilización de capital privado, amplíen la oferta e impulsen la rehabilitación del parque residencial.</description>
-      <dc:creator>EjePrime</dc:creator>
-    </item>
-    <item>
-      <title>Los precios de la vivienda se incrementan un 13% interanual en noviembre, según Tinsa</title>
-      <link>https://www.ejeprime.com/residencial/los-precios-de-la-vivienda-se-incrementan-un-13-interanual-en-noviembre-segun-tinsa</link>
-      <guid isPermaLink="true">https://www.ejeprime.com/residencial/los-precios-de-la-vivienda-se-incrementan-un-13-interanual-en-noviembre-segun-tinsa</guid>
-      <pubDate>Fri, 04 Dec 2026 14:14:00 +0000</pubDate>
-      <description>Su evolución es 8,6 puntos mayor que la inflación. Sin embargo, por cuarto mes consecutivo aumentan menos del 1%, una cota que fue superada de forma continuada en el primer semestre y que incide en la tendencia de desaceleración.</description>
       <dc:creator>EjePrime</dc:creator>
     </item>
   </channel>

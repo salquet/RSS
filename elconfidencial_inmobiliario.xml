@@ -5,14 +5,35 @@
     <link>https://www.elconfidencial.com/inmobiliario/</link>
     <description>Noticias inmobiliarias de El Confidencial</description>
     <language>es</language>
-    <lastBuildDate>Wed, 23 Dec 2026 14:44:15 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:44:16 +0000</lastBuildDate>
     <atom:link href="https://www.elconfidencial.com/inmobiliario/" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Adiós clásico asador español, hola karaoke mexicano: así está cambiando la restauración de lujo en Madrid</title>
+      <link>https://www.elconfidencial.com/inmobiliario/comercial/2026-12-24/restaurantes-madrid-lujo-mexicano-jorge-juan_4493234/</link>
+      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/comercial/2026-12-24/restaurantes-madrid-lujo-mexicano-jorge-juan_4493234/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>El desembarco de un nuevo jugador en la madrileña calle Jorge Juan, la Milla de Oro de la restauración de lujo, marca un punto de inflexión sobre cómo está cambiando la oferta gastronómica de la capital</description>
+    </item>
     <item>
       <title>Manuel Rodríguez, CEO de Grupo Salas, sobre el empleo: "Estamos engañando a los jóvenes haciéndoles pensar que todos deben ser licenciados"</title>
       <link>https://www.elconfidencial.com/inmobiliario/2026-12-23/construccion-jovenes-empleo-salarios-rodriguez-1mult_4449504/</link>
       <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/2026-12-23/construccion-jovenes-empleo-salarios-rodriguez-1mult_4449504/</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>El constructor advierte sobre la necesidad de incorporar operarios cualificados para edificar los inmuebles demandados y reivindica la formación técnica como una vía laboral de alta remuneración frente a los estudios universitarios</description>
+    </item>
+    <item>
+      <title>"El error histórico fue permitir que la vivienda protegida perdiera su protección"</title>
+      <link>https://www.elconfidencial.com/inmobiliario/residencial/2026-12-23/entrevista-greg-clark-operacion-chamartin-coam_4489565/</link>
+      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/residencial/2026-12-23/entrevista-greg-clark-operacion-chamartin-coam_4489565/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>El profesor Greg Clark es una de las voces más escuchadas del mundo cuando se habla del futuro de las ciudades: fue asesor principal del Gobierno del Reino Unido en materia de ciudades y de la española Operación Chamartín</description>
+    </item>
+    <item>
+      <title>Algo pasa en Sagasta 27: Persepolis se atraganta con su proyecto de pisos de lujo estrella en Madrid</title>
+      <link>https://www.elconfidencial.com/inmobiliario/residencial/2026-12-23/casas-lujo-chamberi-persepolis-mitra-ghamsari_4486275/</link>
+      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/residencial/2026-12-23/casas-lujo-chamberi-persepolis-mitra-ghamsari_4486275/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Persepolis Investments, sociedad de inversión inmobiliaria fundada por Mitra Ghamsari, se ha visto obligada a echar el freno, a replantear el proyecto y a retrasar la comercialización de las viviendas</description>
     </item>
     <item>
       <title>Tishman Speyer, el dueño del Rockefeller Center, compra el edificio de apartamentos Gran Vía 48</title>
@@ -27,20 +48,6 @@
       <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/residencial/2026-12-23/casas-lujo-marbella-branded-residences-armani-lamborghini-dolce-gabanna-four-seasons_4466870/</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>Marbella y su área de influencia han dejado atrás la etiqueta de destino vacacional de temporada para convertirse en uno de los principales polos residenciales de ultralujo del mundo</description>
-    </item>
-    <item>
-      <title>Algo pasa en Sagasta 27: Persepolis se atraganta con su proyecto de pisos de lujo estrella en Madrid</title>
-      <link>https://www.elconfidencial.com/inmobiliario/residencial/2026-12-23/casas-lujo-chamberi-persepolis-mitra-ghamsari_4486275/</link>
-      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/residencial/2026-12-23/casas-lujo-chamberi-persepolis-mitra-ghamsari_4486275/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Persepolis Investments, sociedad de inversión inmobiliaria fundada por Mitra Ghamsari, se ha visto obligada a echar el freno, a replantear el proyecto y a retrasar la comercialización de las viviendas</description>
-    </item>
-    <item>
-      <title>"El error histórico fue permitir que la vivienda protegida perdiera su protección"</title>
-      <link>https://www.elconfidencial.com/inmobiliario/residencial/2026-12-23/entrevista-greg-clark-operacion-chamartin-coam_4489565/</link>
-      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/residencial/2026-12-23/entrevista-greg-clark-operacion-chamartin-coam_4489565/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>El profesor Greg Clark es una de las voces más escuchadas del mundo cuando se habla del futuro de las ciudades: fue asesor principal del Gobierno del Reino Unido en materia de ciudades y de la española Operación Chamartín</description>
     </item>
     <item>
       <title>El juez exime de responsabilidad en la quiebra de Oasiz al dueño francés</title>
@@ -61,7 +68,6 @@
       <link>https://www.elconfidencial.com/inmobiliario/residencial/2026-12-21/el-guru-que-obro-el-milagro-de-la-vivienda-en-zurich_4487839/</link>
       <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/residencial/2026-12-21/el-guru-que-obro-el-milagro-de-la-vivienda-en-zurich_4487839/</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Andreas Hofer es un nombre imprescindible cuando se habla de vivienda asequible en Europa. Sus modelos de cooperativas han convertido a la financiera Zúrich en adalid del derecho a un hogar</description>
     </item>
     <item>
       <title>La tecnología española que garantiza la seguridad del AVE japonés (y España apenas usa)</title>
@@ -106,21 +112,9 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Torreguadiaro iguala ya a Sotogrande Costa en precio y se consolida como la extensión natural de Sotogrande, según el Instituto Coordenadas</title>
-      <link>https://www.elconfidencial.com/inmobiliario/2026-12-17/torreguadiaro-sotogrande-boom-inmobiliario-1hms-1svm_4486280/</link>
-      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/2026-12-17/torreguadiaro-sotogrande-boom-inmobiliario-1hms-1svm_4486280/</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Los dueños del CD Leganés y Besant Capital negocian la compra de Alcalá 16</title>
-      <link>https://www.elconfidencial.com/inmobiliario/2026-12-17/hoteles-lujo-canalejas-four-season-885-hospitality-besant-capital-sudeep-ramnani-jai-mahtani_4481020/</link>
-      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/2026-12-17/hoteles-lujo-canalejas-four-season-885-hospitality-besant-capital-sudeep-ramnani-jai-mahtani_4481020/</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Argis echa raíces en Tetuán con otras 25 viviendas desde 431.000 euros</title>
-      <link>https://www.elconfidencial.com/inmobiliario/residencial/2026-12-17/argis-living-tetual-viviendas-obra-nueva-ecoeficientes_4485001/</link>
-      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/residencial/2026-12-17/argis-living-tetual-viviendas-obra-nueva-ecoeficientes_4485001/</guid>
+      <title>El TSJM tumba los derechos de reversión y arranca definitivamente la Operación Chamartín</title>
+      <link>https://www.elconfidencial.com/inmobiliario/2026-12-17/la-justicia-determina-que-no-existen-derechos-de-reversion-sobre-los-terrenos-de-madrid-nuevo-norte_4486362/</link>
+      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/2026-12-17/la-justicia-determina-que-no-existen-derechos-de-reversion-sobre-los-terrenos-de-madrid-nuevo-norte_4486362/</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -130,21 +124,21 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Argis echa raíces en Tetuán con otras 25 viviendas desde 431.000 euros</title>
+      <link>https://www.elconfidencial.com/inmobiliario/residencial/2026-12-17/argis-living-tetual-viviendas-obra-nueva-ecoeficientes_4485001/</link>
+      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/residencial/2026-12-17/argis-living-tetual-viviendas-obra-nueva-ecoeficientes_4485001/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Los dueños del CD Leganés y Besant Capital negocian la compra de Alcalá 16</title>
+      <link>https://www.elconfidencial.com/inmobiliario/2026-12-17/hoteles-lujo-canalejas-four-season-885-hospitality-besant-capital-sudeep-ramnani-jai-mahtani_4481020/</link>
+      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/2026-12-17/hoteles-lujo-canalejas-four-season-885-hospitality-besant-capital-sudeep-ramnani-jai-mahtani_4481020/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>La compra de viviendas se desploma un 22,4% en octubre, su mayor caída en tres años</title>
       <link>https://www.elconfidencial.com/inmobiliario/2026-12-16/vivienda-hipotecas-compraventa_4485545/</link>
       <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/2026-12-16/vivienda-hipotecas-compraventa_4485545/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Madrid y Barcelona, dos recetas opuestas ante una crisis de la vivienda que se desborda en la capital</title>
-      <link>https://www.elconfidencial.com/inmobiliario/residencial/2026-12-16/vivienda-barrioradar-madrid-barcelona-inflacion-sorpaso_4476221/</link>
-      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/residencial/2026-12-16/vivienda-barrioradar-madrid-barcelona-inflacion-sorpaso_4476221/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Gavari vende a Invesco y Amro su primera residencia de estudiantes en Portugal</title>
-      <link>https://www.elconfidencial.com/inmobiliario/inversiones-alternativas/2026-12-16/residencia-estudiantes-gavari-invesco-real-estate-amro-portugal_4485100/</link>
-      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/inversiones-alternativas/2026-12-16/residencia-estudiantes-gavari-invesco-real-estate-amro-portugal_4485100/</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -154,10 +148,16 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Aklea lanza un vehículo de deuda de 30 millones para financiar la adquisición de suelo finalista</title>
-      <link>https://www.elconfidencial.com/inmobiliario/suelo/2026-12-15/aklea-vehiculo-deuda-compra-suelo-finalista_4484254/</link>
-      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/suelo/2026-12-15/aklea-vehiculo-deuda-compra-suelo-finalista_4484254/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Gavari vende a Invesco y Amro su primera residencia de estudiantes en Portugal</title>
+      <link>https://www.elconfidencial.com/inmobiliario/inversiones-alternativas/2026-12-16/residencia-estudiantes-gavari-invesco-real-estate-amro-portugal_4485100/</link>
+      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/inversiones-alternativas/2026-12-16/residencia-estudiantes-gavari-invesco-real-estate-amro-portugal_4485100/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Madrid y Barcelona, dos recetas opuestas ante una crisis de la vivienda que se desborda en la capital</title>
+      <link>https://www.elconfidencial.com/inmobiliario/residencial/2026-12-16/vivienda-barrioradar-madrid-barcelona-inflacion-sorpaso_4476221/</link>
+      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/residencial/2026-12-16/vivienda-barrioradar-madrid-barcelona-inflacion-sorpaso_4476221/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Bruselas analiza posibles ayudas públicas al Madrid por la recalificación de los terrenos de Valdebebas</title>
@@ -169,6 +169,12 @@
       <title>Alertan a Bruselas del intento del Real Madrid de cobrar 20 M por los 'parkings' del Bernabéu</title>
       <link>https://www.elconfidencial.com/inmobiliario/inversiones-alternativas/2026-12-15/parking-bernabeu-comision-europea-almeida_4484347/</link>
       <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/inversiones-alternativas/2026-12-15/parking-bernabeu-comision-europea-almeida_4484347/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Aklea lanza un vehículo de deuda de 30 millones para financiar la adquisición de suelo finalista</title>
+      <link>https://www.elconfidencial.com/inmobiliario/suelo/2026-12-15/aklea-vehiculo-deuda-compra-suelo-finalista_4484254/</link>
+      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/suelo/2026-12-15/aklea-vehiculo-deuda-compra-suelo-finalista_4484254/</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -214,15 +220,15 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Al lado de Netflix y el Cholo, los Capriles eligen Tres Cantos para su primer alquiler temporal</title>
-      <link>https://www.elconfidencial.com/inmobiliario/inversiones-alternativas/2026-12-09/orinoquia-axel-capriles-tres-cantos-alojamientos-temporales-inmobilario-simeone-netflix_4477435/</link>
-      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/inversiones-alternativas/2026-12-09/orinoquia-axel-capriles-tres-cantos-alojamientos-temporales-inmobilario-simeone-netflix_4477435/</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>"Tenemos que dejar de llamar fondos buitre a quienes queremos atraer"</title>
       <link>https://www.elconfidencial.com/inmobiliario/residencial/2026-12-09/carolina-roca-presidenta-asprima-promotores-viviendas-precios_4478752/</link>
       <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/residencial/2026-12-09/carolina-roca-presidenta-asprima-promotores-viviendas-precios_4478752/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Al lado de Netflix y el Cholo, los Capriles eligen Tres Cantos para su primer alquiler temporal</title>
+      <link>https://www.elconfidencial.com/inmobiliario/inversiones-alternativas/2026-12-09/orinoquia-axel-capriles-tres-cantos-alojamientos-temporales-inmobilario-simeone-netflix_4477435/</link>
+      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/inversiones-alternativas/2026-12-09/orinoquia-axel-capriles-tres-cantos-alojamientos-temporales-inmobilario-simeone-netflix_4477435/</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -241,12 +247,6 @@
       <title>"Hay promociones de obra nueva que han salido a 25.000 €/m² y que va a costar vender"</title>
       <link>https://www.elconfidencial.com/inmobiliario/residencial/2026-12-06/casas-de-lujo-barrio-de-salamanca-centro-de-madrid-barrios-prime-knight-frank-humprhey-white-carlos-zamora-daniel-caprarin_4478165/</link>
       <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/residencial/2026-12-06/casas-de-lujo-barrio-de-salamanca-centro-de-madrid-barrios-prime-knight-frank-humprhey-white-carlos-zamora-daniel-caprarin_4478165/</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>No es ático todo lo que reluce: el 75% de los que están a la venta no lo son</title>
-      <link>https://www.elconfidencial.com/inmobiliario/residencial/2026-12-06/casas-de-lujo-aticos-uxban-gonzalo-robles-colliers-inmobiliario_4461689/</link>
-      <guid isPermaLink="true">https://www.elconfidencial.com/inmobiliario/residencial/2026-12-06/casas-de-lujo-aticos-uxban-gonzalo-robles-colliers-inmobiliario_4461689/</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
